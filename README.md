@@ -239,12 +239,12 @@ http://localhost:5000
 
 <h2>👨‍💻 Author</h2>
 
-<p>Developed by <strong>Your Name</strong></p>
+<p>Developed by <strong>Khairul Islam</strong></p>
 
 <hr>
 
 <h2>📜 License</h2>
 
-<p>This project is licensed under the <strong>MIT License</strong>.</p>
+<p>This project is licensed under the .....</p>
 
 </div>
