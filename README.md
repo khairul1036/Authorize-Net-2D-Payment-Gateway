@@ -200,11 +200,9 @@ http://localhost:5000
 
 <h2>🖼️ UI Screenshot</h2>
 
-<p>Add your UI screenshot here:</p>
+<p>Payment Interface Preview:</p>
 
-<pre>
-&lt;img src="./screenshots/payment-ui.png" alt="Payment UI Screenshot" width="800"&gt;
-</pre>
+<img src="./screenshots/payment-ui.png" alt="Payment UI Screenshot" width="800">
 
 <hr>
 
